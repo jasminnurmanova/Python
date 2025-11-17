@@ -1,1 +1,1 @@
-gvtyvftf5rf1111
+print(111)
